@@ -13,10 +13,10 @@
   },
   "dependencies": {
     "@astrojs/cloudflare": "14",
-    "@astrojs/mdx": "^8.1.6",
-    "@astrojs/rss": "^4.0.19",
-    "@astrojs/sitemap": "^3.7.6",
-    "@lucide/astro": "^1.84.0",
+    "@astrojs/mdx": "^8.2.0",
+    "@astrojs/rss": "^4.0.20",
+    "@astrojs/sitemap": "^3.7.8",
+    "@lucide/astro": "^1.91.0",
     "@tailwindcss/vite": "^4.3.5",
     "astro": "^7.4.13",
     "tailwindcss": "^4.0.0"
@@ -24,7 +24,11 @@
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
     "typescript": "^6.0.3",
-    "wrangler": "^4.169.1",
+    "wrangler": "^4.173.1",
     "vite": "^8.4.0"
+  },
+  "//": "overrides.css-what: clears Dependabot alerts #87-#89 (css-what <8.1.0); remove once svgo/css-select allow css-what >=8.1.0",
+  "overrides": {
+    "css-what": "^8.1.0"
   }
 }
